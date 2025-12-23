@@ -1,0 +1,941 @@
+{
+  "cards": [
+    {
+      "id": "aries-mars-initiate",
+      "sign": "Aries",
+      "element": "Fire",
+      "modality": "Cardinal",
+      "planet": "Mars",
+      "action": "Initiate",
+      "symbol": "♈︎",
+      "color": "#FF6B35",
+      "keywords": ["courage", "leadership", "action", "energy"],
+      "meaning": {
+        "es": "Hoy es el día para dar el primer paso. La energía de Aries te impulsa a comenzar algo nuevo con valentía y determinación. No esperes más.",
+        "en": "Today is the day to take the first step. Aries energy drives you to start something new with courage and determination. Don't wait any longer."
+      },
+      "dailyAction": {
+        "es": "Identifica UN proyecto que has estado posponiendo e inicia la primera acción concreta hoy.",
+        "en": "Identify ONE project you've been postponing and initiate the first concrete action today."
+      },
+      "affirmation": {
+        "es": "Soy el inicio de todo lo que deseo crear",
+        "en": "I am the beginning of everything I wish to create"
+      }
+    },
+    {
+      "id": "aries-sun-lead",
+      "sign": "Aries",
+      "element": "Fire",
+      "modality": "Fixed",
+      "planet": "Sun",
+      "action": "Lead",
+      "symbol": "♈︎",
+      "color": "#FF6B35",
+      "keywords": ["authority", "confidence", "visibility", "command"],
+      "meaning": {
+        "es": "Tu luz interior brilla con intensidad. Es momento de tomar las riendas y guiar a otros con el ejemplo. El liderazgo auténtico nace de la confianza en uno mismo.",
+        "en": "Your inner light shines intensely. It's time to take the reins and guide others by example. Authentic leadership is born from self-confidence."
+      },
+      "dailyAction": {
+        "es": "Asume el liderazgo en una situación donde normalmente te mantienes al margen.",
+        "en": "Take leadership in a situation where you normally stay on the sidelines."
+      },
+      "affirmation": {
+        "es": "Lidero con luz y autenticidad",
+        "en": "I lead with light and authenticity"
+      }
+    },
+    {
+      "id": "aries-jupiter-expand",
+      "sign": "Aries",
+      "element": "Fire",
+      "modality": "Mutable",
+      "planet": "Jupiter",
+      "action": "Expand",
+      "symbol": "♈︎",
+      "color": "#FF6B35",
+      "keywords": ["growth", "opportunity", "abundance", "vision"],
+      "meaning": {
+        "es": "Las fronteras son ilusorias. La energía expansiva de Júpiter en Aries te invita a pensar en grande y actuar con audacia. El universo apoya tu crecimiento.",
+        "en": "Boundaries are illusory. Jupiter's expansive energy in Aries invites you to think big and act boldly. The universe supports your growth."
+      },
+      "dailyAction": {
+        "es": "Amplía una meta que tenías. Si pensabas en 10, piensa en 100. Expande tu visión.",
+        "en": "Expand a goal you had. If you were thinking 10, think 100. Expand your vision."
+      },
+      "affirmation": {
+        "es": "Me expando más allá de mis límites conocidos",
+        "en": "I expand beyond my known limits"
+      }
+    },
+    {
+      "id": "taurus-venus-cultivate",
+      "sign": "Taurus",
+      "element": "Earth",
+      "modality": "Cardinal",
+      "planet": "Venus",
+      "action": "Cultivate",
+      "symbol": "♉︎",
+      "color": "#8B4513",
+      "keywords": ["patience", "growth", "nurture", "value"],
+      "meaning": {
+        "es": "Lo que siembras hoy florecerá mañana. Venus en Tauro te recuerda que las cosas valiosas requieren tiempo y cuidado constante. Cultiva con paciencia.",
+        "en": "What you plant today will bloom tomorrow. Venus in Taurus reminds you that valuable things require time and constant care. Cultivate with patience."
+      },
+      "dailyAction": {
+        "es": "Dedica tiempo a algo que requiere paciencia: una planta, una relación, una habilidad.",
+        "en": "Dedicate time to something that requires patience: a plant, a relationship, a skill."
+      },
+      "affirmation": {
+        "es": "Cultivo con amor lo que deseo ver florecer",
+        "en": "I cultivate with love what I wish to see flourish"
+      }
+    },
+    {
+      "id": "taurus-saturn-build",
+      "sign": "Taurus",
+      "element": "Earth",
+      "modality": "Fixed",
+      "planet": "Saturn",
+      "action": "Build",
+      "symbol": "♉︎",
+      "color": "#8B4513",
+      "keywords": ["structure", "discipline", "foundation", "permanence"],
+      "meaning": {
+        "es": "Las estructuras sólidas se construyen ladrillo a ladrillo. Saturno en Tauro te pide disciplina y compromiso a largo plazo. Lo que construyas hoy perdurará.",
+        "en": "Solid structures are built brick by brick. Saturn in Taurus asks for discipline and long-term commitment. What you build today will endure."
+      },
+      "dailyAction": {
+        "es": "Trabaja en los cimientos de un proyecto importante. Estructura antes de decorar.",
+        "en": "Work on the foundations of an important project. Structure before decoration."
+      },
+      "affirmation": {
+        "es": "Construyo con disciplina bases que perdurarán",
+        "en": "I build with discipline foundations that will endure"
+      }
+    },
+    {
+      "id": "taurus-mercury-materialize",
+      "sign": "Taurus",
+      "element": "Earth",
+      "modality": "Mutable",
+      "planet": "Mercury",
+      "action": "Materialize",
+      "symbol": "♉︎",
+      "color": "#8B4513",
+      "keywords": ["manifest", "practical", "tangible", "concrete"],
+      "meaning": {
+        "es": "Las ideas deben tomar forma física. Mercurio en Tauro traduce pensamientos en realidad tangible. Hoy es día de hacer concreto lo abstracto.",
+        "en": "Ideas must take physical form. Mercury in Taurus translates thoughts into tangible reality. Today is the day to make the abstract concrete."
+      },
+      "dailyAction": {
+        "es": "Toma una idea que has tenido y dale forma física: escríbela, dibújala, créala.",
+        "en": "Take an idea you've had and give it physical form: write it, draw it, create it."
+      },
+      "affirmation": {
+        "es": "Materializo mis pensamientos en realidad",
+        "en": "I materialize my thoughts into reality"
+      }
+    },
+    {
+      "id": "gemini-mercury-communicate",
+      "sign": "Gemini",
+      "element": "Air",
+      "modality": "Cardinal",
+      "planet": "Mercury",
+      "action": "Communicate",
+      "symbol": "♊︎",
+      "color": "#C0C0C0",
+      "keywords": ["expression", "connection", "exchange", "clarity"],
+      "meaning": {
+        "es": "Las palabras tienen poder. Mercurio en Géminis activa tu capacidad de expresión y conexión. Comunica con claridad lo que necesitas decir.",
+        "en": "Words have power. Mercury in Gemini activates your capacity for expression and connection. Communicate clearly what you need to say."
+      },
+      "dailyAction": {
+        "es": "Inicia una conversación importante que has estado evitando. Expresa con claridad.",
+        "en": "Start an important conversation you've been avoiding. Express with clarity."
+      },
+      "affirmation": {
+        "es": "Me comunico con claridad y propósito",
+        "en": "I communicate with clarity and purpose"
+      }
+    },
+    {
+      "id": "gemini-uranus-innovate",
+      "sign": "Gemini",
+      "element": "Air",
+      "modality": "Fixed",
+      "planet": "Uranus",
+      "action": "Innovate",
+      "symbol": "♊︎",
+      "color": "#C0C0C0",
+      "keywords": ["originality", "breakthrough", "revolution", "genius"],
+      "meaning": {
+        "es": "Rompe los patrones establecidos. Urano en Géminis trae ideas revolucionarias y soluciones inesperadas. Atrévete a pensar diferente.",
+        "en": "Break established patterns. Uranus in Gemini brings revolutionary ideas and unexpected solutions. Dare to think differently."
+      },
+      "dailyAction": {
+        "es": "Aborda un problema familiar desde un ángulo completamente nuevo e inesperado.",
+        "en": "Approach a familiar problem from a completely new and unexpected angle."
+      },
+      "affirmation": {
+        "es": "Innovo con libertad y originalidad",
+        "en": "I innovate with freedom and originality"
+      }
+    },
+    {
+      "id": "gemini-neptune-imagine",
+      "sign": "Gemini",
+      "element": "Air",
+      "modality": "Mutable",
+      "planet": "Neptune",
+      "action": "Imagine",
+      "symbol": "♊︎",
+      "color": "#C0C0C0",
+      "keywords": ["dreams", "intuition", "creativity", "vision"],
+      "meaning": {
+        "es": "La imaginación es el puente entre mundos. Neptuno en Géminis disuelve los límites de lo posible. Permite que tu mente sueñe sin restricciones.",
+        "en": "Imagination is the bridge between worlds. Neptune in Gemini dissolves the limits of the possible. Allow your mind to dream without restrictions."
+      },
+      "dailyAction": {
+        "es": "Dedica 15 minutos a soñar despierto sin juzgar. Anota las visiones que lleguen.",
+        "en": "Spend 15 minutes daydreaming without judgment. Write down the visions that come."
+      },
+      "affirmation": {
+        "es": "Mi imaginación crea nuevas realidades",
+        "en": "My imagination creates new realities"
+      }
+    },
+    {
+      "id": "cancer-moon-nurture",
+      "sign": "Cancer",
+      "element": "Water",
+      "modality": "Cardinal",
+      "planet": "Moon",
+      "action": "Nurture",
+      "symbol": "♋︎",
+      "color": "#4A90E2",
+      "keywords": ["care", "emotion", "home", "protection"],
+      "meaning": {
+        "es": "El cuidado es una forma de amor. La Luna en Cáncer te conecta con tu capacidad de nutrir y proteger. Cuida de ti y de los tuyos.",
+        "en": "Care is a form of love. Moon in Cancer connects you with your capacity to nurture and protect. Take care of yourself and yours."
+      },
+      "dailyAction": {
+        "es": "Realiza un acto de cuidado genuino: para ti mismo, tu hogar, o alguien que amas.",
+        "en": "Perform an act of genuine care: for yourself, your home, or someone you love."
+      },
+      "affirmation": {
+        "es": "Nutro con amor todo lo que toco",
+        "en": "I nurture with love everything I touch"
+      }
+    },
+    {
+      "id": "cancer-pluto-transform",
+      "sign": "Cancer",
+      "element": "Water",
+      "modality": "Fixed",
+      "planet": "Pluto",
+      "action": "Transform",
+      "symbol": "♋︎",
+      "color": "#4A90E2",
+      "keywords": ["rebirth", "power", "depth", "renewal"],
+      "meaning": {
+        "es": "De las profundidades emerge el poder. Plutón en Cáncer transforma desde las raíces emocionales. Permite que lo viejo muera para que nazca lo nuevo.",
+        "en": "From the depths emerges power. Pluto in Cancer transforms from emotional roots. Allow the old to die so the new can be born."
+      },
+      "dailyAction": {
+        "es": "Identifica un patrón emocional que ya no te sirve y comienza a soltarlo conscientemente.",
+        "en": "Identify an emotional pattern that no longer serves you and begin to consciously release it."
+      },
+      "affirmation": {
+        "es": "Me transformo desde mis raíces más profundas",
+        "en": "I transform from my deepest roots"
+      }
+    },
+    {
+      "id": "cancer-venus-embrace",
+      "sign": "Cancer",
+      "element": "Water",
+      "modality": "Mutable",
+      "planet": "Venus",
+      "action": "Embrace",
+      "symbol": "♋︎",
+      "color": "#4A90E2",
+      "keywords": ["acceptance", "love", "warmth", "belonging"],
+      "meaning": {
+        "es": "Abraza con amor. Venus en Cáncer te enseña que el abrazo genuino sana y transforma. Acepta con ternura lo que la vida te ofrece.",
+        "en": "Embrace with love. Venus in Cancer teaches that genuine embrace heals and transforms. Accept tenderly what life offers you."
+      },
+      "dailyAction": {
+        "es": "Abraza algo o alguien que has rechazado: una emoción, una persona, una parte de ti.",
+        "en": "Embrace something or someone you've rejected: an emotion, a person, a part of yourself."
+      },
+      "affirmation": {
+        "es": "Abrazo con amor incondicional",
+        "en": "I embrace with unconditional love"
+      }
+    },
+    {
+      "id": "leo-sun-shine",
+      "sign": "Leo",
+      "element": "Fire",
+      "modality": "Cardinal",
+      "planet": "Sun",
+      "action": "Shine",
+      "symbol": "♌︎",
+      "color": "#FF6B35",
+      "keywords": ["radiance", "confidence", "expression", "joy"],
+      "meaning": {
+        "es": "Tu luz es tu regalo al mundo. El Sol en Leo te invita a brillar sin disculpas. Expresa tu esencia única con alegría y confianza.",
+        "en": "Your light is your gift to the world. Sun in Leo invites you to shine without apologies. Express your unique essence with joy and confidence."
+      },
+      "dailyAction": {
+        "es": "Haz algo que te haga brillar: canta, baila, presenta, crea. Sin miedo al juicio.",
+        "en": "Do something that makes you shine: sing, dance, present, create. Without fear of judgment."
+      },
+      "affirmation": {
+        "es": "Brillo con mi luz única e irrepetible",
+        "en": "I shine with my unique and unrepeatable light"
+      }
+    },
+    {
+      "id": "leo-mars-conquer",
+      "sign": "Leo",
+      "element": "Fire",
+      "modality": "Fixed",
+      "planet": "Mars",
+      "action": "Conquer",
+      "symbol": "♌︎",
+      "color": "#FF6B35",
+      "keywords": ["victory", "courage", "ambition", "triumph"],
+      "meaning": {
+        "es": "La victoria espera a quienes se atreven. Marte en Leo te da el coraje del león. Conquista tus metas con determinación feroz.",
+        "en": "Victory awaits those who dare. Mars in Leo gives you the lion's courage. Conquer your goals with fierce determination."
+      },
+      "dailyAction": {
+        "es": "Enfrenta un desafío que has estado evitando. Hoy es día de conquistar.",
+        "en": "Face a challenge you've been avoiding. Today is the day to conquer."
+      },
+      "affirmation": {
+        "es": "Conquisto mis metas con valor de león",
+        "en": "I conquer my goals with lion's courage"
+      }
+    },
+    {
+      "id": "leo-jupiter-celebrate",
+      "sign": "Leo",
+      "element": "Fire",
+      "modality": "Mutable",
+      "planet": "Jupiter",
+      "action": "Celebrate",
+      "symbol": "♌︎",
+      "color": "#FF6B35",
+      "keywords": ["joy", "abundance", "gratitude", "festivity"],
+      "meaning": {
+        "es": "La vida merece ser celebrada. Júpiter en Leo amplifica la alegría y la abundancia. Reconoce tus victorias y comparte tu felicidad.",
+        "en": "Life deserves to be celebrated. Jupiter in Leo amplifies joy and abundance. Recognize your victories and share your happiness."
+      },
+      "dailyAction": {
+        "es": "Celebra algo hoy, por pequeño que sea. La gratitud amplifica la abundancia.",
+        "en": "Celebrate something today, no matter how small. Gratitude amplifies abundance."
+      },
+      "affirmation": {
+        "es": "Celebro cada victoria en mi camino",
+        "en": "I celebrate every victory on my path"
+      }
+    },
+    {
+      "id": "virgo-mercury-analyze",
+      "sign": "Virgo",
+      "element": "Earth",
+      "modality": "Cardinal",
+      "planet": "Mercury",
+      "action": "Analyze",
+      "symbol": "♍︎",
+      "color": "#8B4513",
+      "keywords": ["precision", "detail", "clarity", "understanding"],
+      "meaning": {
+        "es": "En los detalles habita la verdad. Mercurio en Virgo agudiza tu mente analítica. Examina con precisión antes de actuar.",
+        "en": "Truth dwells in the details. Mercury in Virgo sharpens your analytical mind. Examine with precision before acting."
+      },
+      "dailyAction": {
+        "es": "Analiza un problema descomponiéndolo en sus partes más pequeñas.",
+        "en": "Analyze a problem by breaking it down into its smallest parts."
+      },
+      "affirmation": {
+        "es": "Mi mente analiza con claridad y precisión",
+        "en": "My mind analyzes with clarity and precision"
+      }
+    },
+    {
+      "id": "virgo-saturn-perfect",
+      "sign": "Virgo",
+      "element": "Earth",
+      "modality": "Fixed",
+      "planet": "Saturn",
+      "action": "Perfect",
+      "symbol": "♍︎",
+      "color": "#8B4513",
+      "keywords": ["mastery", "refinement", "excellence", "discipline"],
+      "meaning": {
+        "es": "La excelencia es un hábito. Saturno en Virgo te guía hacia la maestría a través de la práctica disciplinada. Perfecciona tu arte.",
+        "en": "Excellence is a habit. Saturn in Virgo guides you toward mastery through disciplined practice. Perfect your craft."
+      },
+      "dailyAction": {
+        "es": "Dedica tiempo a perfeccionar una habilidad. Practica con intención de mejorar.",
+        "en": "Dedicate time to perfecting a skill. Practice with intention to improve."
+      },
+      "affirmation": {
+        "es": "Perfecciono mi arte con dedicación constante",
+        "en": "I perfect my craft with constant dedication"
+      }
+    },
+    {
+      "id": "virgo-moon-serve",
+      "sign": "Virgo",
+      "element": "Earth",
+      "modality": "Mutable",
+      "planet": "Moon",
+      "action": "Serve",
+      "symbol": "♍︎",
+      "color": "#8B4513",
+      "keywords": ["service", "humility", "help", "devotion"],
+      "meaning": {
+        "es": "Servir es la forma más alta de amor. La Luna en Virgo te conecta con el servicio genuino. Ayuda sin esperar reconocimiento.",
+        "en": "To serve is the highest form of love. Moon in Virgo connects you with genuine service. Help without expecting recognition."
+      },
+      "dailyAction": {
+        "es": "Realiza un acto de servicio anónimo. Ayuda sin que nadie sepa que fuiste tú.",
+        "en": "Perform an act of anonymous service. Help without anyone knowing it was you."
+      },
+      "affirmation": {
+        "es": "Sirvo con amor y humildad",
+        "en": "I serve with love and humility"
+      }
+    },
+    {
+      "id": "libra-venus-harmonize",
+      "sign": "Libra",
+      "element": "Air",
+      "modality": "Cardinal",
+      "planet": "Venus",
+      "action": "Harmonize",
+      "symbol": "♎︎",
+      "color": "#C0C0C0",
+      "keywords": ["balance", "beauty", "peace", "cooperation"],
+      "meaning": {
+        "es": "El equilibrio es el camino. Venus en Libra te invita a crear armonía en todas tus relaciones. Busca el punto medio que beneficie a todos.",
+        "en": "Balance is the way. Venus in Libra invites you to create harmony in all your relationships. Seek the middle ground that benefits everyone."
+      },
+      "dailyAction": {
+        "es": "Resuelve un conflicto buscando un acuerdo donde todos ganen.",
+        "en": "Resolve a conflict by seeking an agreement where everyone wins."
+      },
+      "affirmation": {
+        "es": "Creo armonía en todo lo que toco",
+        "en": "I create harmony in everything I touch"
+      }
+    },
+    {
+      "id": "libra-saturn-commit",
+      "sign": "Libra",
+      "element": "Air",
+      "modality": "Fixed",
+      "planet": "Saturn",
+      "action": "Commit",
+      "symbol": "♎︎",
+      "color": "#C0C0C0",
+      "keywords": ["responsibility", "loyalty", "partnership", "duty"],
+      "meaning": {
+        "es": "El compromiso verdadero transforma. Saturno en Libra te pide seriedad en tus relaciones. Honra tus acuerdos con integridad.",
+        "en": "True commitment transforms. Saturn in Libra asks for seriousness in your relationships. Honor your agreements with integrity."
+      },
+      "dailyAction": {
+        "es": "Reafirma un compromiso importante. Haz algo que demuestre tu lealtad.",
+        "en": "Reaffirm an important commitment. Do something that demonstrates your loyalty."
+      },
+      "affirmation": {
+        "es": "Me comprometo con integridad y lealtad",
+        "en": "I commit with integrity and loyalty"
+      }
+    },
+    {
+      "id": "libra-mercury-negotiate",
+      "sign": "Libra",
+      "element": "Air",
+      "modality": "Mutable",
+      "planet": "Mercury",
+      "action": "Negotiate",
+      "symbol": "♎︎",
+      "color": "#C0C0C0",
+      "keywords": ["diplomacy", "agreement", "fairness", "mediation"],
+      "meaning": {
+        "es": "Las palabras pueden construir puentes. Mercurio en Libra te da el don de la diplomacia. Negocia con gracia y justicia.",
+        "en": "Words can build bridges. Mercury in Libra gives you the gift of diplomacy. Negotiate with grace and fairness."
+      },
+      "dailyAction": {
+        "es": "Negocia algo que beneficie a ambas partes. Practica el arte del acuerdo justo.",
+        "en": "Negotiate something that benefits both parties. Practice the art of fair agreement."
+      },
+      "affirmation": {
+        "es": "Negocio con diplomacia y justicia",
+        "en": "I negotiate with diplomacy and fairness"
+      }
+    },
+    {
+      "id": "scorpio-pluto-penetrate",
+      "sign": "Scorpio",
+      "element": "Water",
+      "modality": "Cardinal",
+      "planet": "Pluto",
+      "action": "Penetrate",
+      "symbol": "♏︎",
+      "color": "#4A90E2",
+      "keywords": ["depth", "truth", "mystery", "intensity"],
+      "meaning": {
+        "es": "La verdad yace en las profundidades. Plutón en Escorpio te da el poder de penetrar más allá de las superficies. Busca lo que está oculto.",
+        "en": "Truth lies in the depths. Pluto in Scorpio gives you the power to penetrate beyond surfaces. Seek what is hidden."
+      },
+      "dailyAction": {
+        "es": "Investiga algo más profundamente. Ve más allá de la primera respuesta.",
+        "en": "Investigate something more deeply. Go beyond the first answer."
+      },
+      "affirmation": {
+        "es": "Penetro las superficies para encontrar la verdad",
+        "en": "I penetrate surfaces to find the truth"
+      }
+    },
+    {
+      "id": "scorpio-mars-intensify",
+      "sign": "Scorpio",
+      "element": "Water",
+      "modality": "Fixed",
+      "planet": "Mars",
+      "action": "Intensify",
+      "symbol": "♏︎",
+      "color": "#4A90E2",
+      "keywords": ["passion", "focus", "power", "determination"],
+      "meaning": {
+        "es": "La intensidad es tu superpoder. Marte en Escorpio concentra toda tu energía en un punto. Intensifica tu enfoque hasta lograr lo imposible.",
+        "en": "Intensity is your superpower. Mars in Scorpio concentrates all your energy at one point. Intensify your focus until you achieve the impossible."
+      },
+      "dailyAction": {
+        "es": "Elige UNA cosa y dedícale toda tu intensidad. Sin distracciones.",
+        "en": "Choose ONE thing and dedicate all your intensity to it. No distractions."
+      },
+      "affirmation": {
+        "es": "Intensifico mi poder hasta lograr lo imposible",
+        "en": "I intensify my power until I achieve the impossible"
+      }
+    },
+    {
+      "id": "scorpio-moon-release",
+      "sign": "Scorpio",
+      "element": "Water",
+      "modality": "Mutable",
+      "planet": "Moon",
+      "action": "Release",
+      "symbol": "♏︎",
+      "color": "#4A90E2",
+      "keywords": ["letting go", "freedom", "healing", "liberation"],
+      "meaning": {
+        "es": "Soltar es el acto más poderoso. La Luna en Escorpio te invita a liberar lo que ya no sirve. En el vacío nace lo nuevo.",
+        "en": "Letting go is the most powerful act. Moon in Scorpio invites you to release what no longer serves. In the void, the new is born."
+      },
+      "dailyAction": {
+        "es": "Suelta algo hoy: un objeto, un resentimiento, una expectativa. Libera espacio.",
+        "en": "Release something today: an object, a resentment, an expectation. Free up space."
+      },
+      "affirmation": {
+        "es": "Libero lo viejo para dar espacio a lo nuevo",
+        "en": "I release the old to make space for the new"
+      }
+    },
+    {
+      "id": "sagittarius-jupiter-explore",
+      "sign": "Sagittarius",
+      "element": "Fire",
+      "modality": "Cardinal",
+      "planet": "Jupiter",
+      "action": "Explore",
+      "symbol": "♐︎",
+      "color": "#FF6B35",
+      "keywords": ["adventure", "discovery", "freedom", "expansion"],
+      "meaning": {
+        "es": "El horizonte siempre tiene más. Júpiter en Sagitario te impulsa a explorar territorios desconocidos. La aventura expande el alma.",
+        "en": "The horizon always has more. Jupiter in Sagittarius drives you to explore unknown territories. Adventure expands the soul."
+      },
+      "dailyAction": {
+        "es": "Explora algo nuevo: un lugar, una idea, una perspectiva diferente.",
+        "en": "Explore something new: a place, an idea, a different perspective."
+      },
+      "affirmation": {
+        "es": "Exploro el mundo con curiosidad infinita",
+        "en": "I explore the world with infinite curiosity"
+      }
+    },
+    {
+      "id": "sagittarius-sun-inspire",
+      "sign": "Sagittarius",
+      "element": "Fire",
+      "modality": "Fixed",
+      "planet": "Sun",
+      "action": "Inspire",
+      "symbol": "♐︎",
+      "color": "#FF6B35",
+      "keywords": ["vision", "motivation", "hope", "meaning"],
+      "meaning": {
+        "es": "Tu visión puede encender otras llamas. El Sol en Sagitario te convierte en portador de inspiración. Comparte tu fuego interior.",
+        "en": "Your vision can ignite other flames. Sun in Sagittarius makes you a carrier of inspiration. Share your inner fire."
+      },
+      "dailyAction": {
+        "es": "Inspira a alguien hoy con tu visión, tu historia, o tu entusiasmo.",
+        "en": "Inspire someone today with your vision, your story, or your enthusiasm."
+      },
+      "affirmation": {
+        "es": "Mi fuego interior inspira a otros",
+        "en": "My inner fire inspires others"
+      }
+    },
+    {
+      "id": "sagittarius-mercury-teach",
+      "sign": "Sagittarius",
+      "element": "Fire",
+      "modality": "Mutable",
+      "planet": "Mercury",
+      "action": "Teach",
+      "symbol": "♐︎",
+      "color": "#FF6B35",
+      "keywords": ["wisdom", "knowledge", "sharing", "guidance"],
+      "meaning": {
+        "es": "Enseñar es aprender dos veces. Mercurio en Sagitario te invita a compartir tu sabiduría. Lo que sabes puede iluminar el camino de otros.",
+        "en": "To teach is to learn twice. Mercury in Sagittarius invites you to share your wisdom. What you know can illuminate others' path."
+      },
+      "dailyAction": {
+        "es": "Enseña algo que sabes a alguien que lo necesita. Comparte tu conocimiento.",
+        "en": "Teach something you know to someone who needs it. Share your knowledge."
+      },
+      "affirmation": {
+        "es": "Comparto mi sabiduría con generosidad",
+        "en": "I share my wisdom with generosity"
+      }
+    },
+    {
+      "id": "capricorn-saturn-structure",
+      "sign": "Capricorn",
+      "element": "Earth",
+      "modality": "Cardinal",
+      "planet": "Saturn",
+      "action": "Structure",
+      "symbol": "♑︎",
+      "color": "#8B4513",
+      "keywords": ["order", "planning", "discipline", "organization"],
+      "meaning": {
+        "es": "El orden precede al éxito. Saturno en Capricornio te pide crear estructuras sólidas. Planifica con visión a largo plazo.",
+        "en": "Order precedes success. Saturn in Capricorn asks you to create solid structures. Plan with long-term vision."
+      },
+      "dailyAction": {
+        "es": "Estructura algo en tu vida: tu tiempo, tu espacio, tus metas.",
+        "en": "Structure something in your life: your time, your space, your goals."
+      },
+      "affirmation": {
+        "es": "Estructuro mi vida con orden y propósito",
+        "en": "I structure my life with order and purpose"
+      }
+    },
+    {
+      "id": "capricorn-mars-achieve",
+      "sign": "Capricorn",
+      "element": "Earth",
+      "modality": "Fixed",
+      "planet": "Mars",
+      "action": "Achieve",
+      "symbol": "♑︎",
+      "color": "#8B4513",
+      "keywords": ["success", "ambition", "accomplishment", "mastery"],
+      "meaning": {
+        "es": "La cumbre espera a quien persiste. Marte en Capricornio te da la tenacidad para alcanzar cualquier meta. El logro es tu destino.",
+        "en": "The summit awaits those who persist. Mars in Capricorn gives you the tenacity to reach any goal. Achievement is your destiny."
+      },
+      "dailyAction": {
+        "es": "Da un paso concreto hacia tu meta más ambiciosa. Cada paso cuenta.",
+        "en": "Take a concrete step toward your most ambitious goal. Every step counts."
+      },
+      "affirmation": {
+        "es": "Logro mis metas con persistencia inquebrantable",
+        "en": "I achieve my goals with unwavering persistence"
+      }
+    },
+    {
+      "id": "capricorn-venus-preserve",
+      "sign": "Capricorn",
+      "element": "Earth",
+      "modality": "Mutable",
+      "planet": "Venus",
+      "action": "Preserve",
+      "symbol": "♑︎",
+      "color": "#8B4513",
+      "keywords": ["legacy", "tradition", "value", "endurance"],
+      "meaning": {
+        "es": "Lo valioso merece ser preservado. Venus en Capricornio te conecta con el legado y la tradición. Protege lo que tiene valor duradero.",
+        "en": "What is valuable deserves to be preserved. Venus in Capricorn connects you with legacy and tradition. Protect what has lasting value."
+      },
+      "dailyAction": {
+        "es": "Preserva algo valioso: una tradición, una relación, un conocimiento ancestral.",
+        "en": "Preserve something valuable: a tradition, a relationship, ancestral knowledge."
+      },
+      "affirmation": {
+        "es": "Preservo lo valioso para las generaciones futuras",
+        "en": "I preserve what is valuable for future generations"
+      }
+    },
+    {
+      "id": "aquarius-uranus-revolutionize",
+      "sign": "Aquarius",
+      "element": "Air",
+      "modality": "Cardinal",
+      "planet": "Uranus",
+      "action": "Revolutionize",
+      "symbol": "♒︎",
+      "color": "#C0C0C0",
+      "keywords": ["change", "innovation", "freedom", "progress"],
+      "meaning": {
+        "es": "El futuro pertenece a los valientes. Urano en Acuario te impulsa a revolucionar lo establecido. Sé el cambio que quieres ver.",
+        "en": "The future belongs to the brave. Uranus in Aquarius drives you to revolutionize the established. Be the change you want to see."
+      },
+      "dailyAction": {
+        "es": "Cambia una regla que ya no funciona. Revoluciona un aspecto de tu rutina.",
+        "en": "Change a rule that no longer works. Revolutionize an aspect of your routine."
+      },
+      "affirmation": {
+        "es": "Revoluciono el mundo con mis ideas",
+        "en": "I revolutionize the world with my ideas"
+      }
+    },
+    {
+      "id": "aquarius-saturn-systematize",
+      "sign": "Aquarius",
+      "element": "Air",
+      "modality": "Fixed",
+      "planet": "Saturn",
+      "action": "Systematize",
+      "symbol": "♒︎",
+      "color": "#C0C0C0",
+      "keywords": ["efficiency", "process", "method", "optimization"],
+      "meaning": {
+        "es": "Los sistemas liberan energía. Saturno en Acuario te ayuda a crear métodos eficientes. Sistematiza para liberar tu potencial creativo.",
+        "en": "Systems free energy. Saturn in Aquarius helps you create efficient methods. Systematize to free your creative potential."
+      },
+      "dailyAction": {
+        "es": "Crea un sistema para algo que haces repetidamente. Optimiza tu proceso.",
+        "en": "Create a system for something you do repeatedly. Optimize your process."
+      },
+      "affirmation": {
+        "es": "Sistematizo para liberar mi potencial",
+        "en": "I systematize to free my potential"
+      }
+    },
+    {
+      "id": "aquarius-mercury-connect",
+      "sign": "Aquarius",
+      "element": "Air",
+      "modality": "Mutable",
+      "planet": "Mercury",
+      "action": "Connect",
+      "symbol": "♒︎",
+      "color": "#C0C0C0",
+      "keywords": ["network", "community", "collaboration", "unity"],
+      "meaning": {
+        "es": "Juntos somos más fuertes. Mercurio en Acuario te conecta con mentes afines. Construye redes que amplifiquen tu impacto.",
+        "en": "Together we are stronger. Mercury in Aquarius connects you with like minds. Build networks that amplify your impact."
+      },
+      "dailyAction": {
+        "es": "Conecta con alguien que comparta tus valores o visión. Amplía tu red.",
+        "en": "Connect with someone who shares your values or vision. Expand your network."
+      },
+      "affirmation": {
+        "es": "Me conecto con otros para crear algo mayor",
+        "en": "I connect with others to create something greater"
+      }
+    },
+    {
+      "id": "pisces-neptune-dream",
+      "sign": "Pisces",
+      "element": "Water",
+      "modality": "Cardinal",
+      "planet": "Neptune",
+      "action": "Dream",
+      "symbol": "♓︎",
+      "color": "#4A90E2",
+      "keywords": ["vision", "intuition", "spirituality", "transcendence"],
+      "meaning": {
+        "es": "Los sueños son el lenguaje del alma. Neptuno en Piscis te conecta con dimensiones más allá de lo visible. Confía en tu intuición.",
+        "en": "Dreams are the language of the soul. Neptune in Pisces connects you with dimensions beyond the visible. Trust your intuition."
+      },
+      "dailyAction": {
+        "es": "Presta atención a tus sueños. Anota las imágenes o mensajes que recibas.",
+        "en": "Pay attention to your dreams. Write down the images or messages you receive."
+      },
+      "affirmation": {
+        "es": "Mis sueños me guían hacia mi destino",
+        "en": "My dreams guide me toward my destiny"
+      }
+    },
+    {
+      "id": "pisces-jupiter-believe",
+      "sign": "Pisces",
+      "element": "Water",
+      "modality": "Fixed",
+      "planet": "Jupiter",
+      "action": "Believe",
+      "symbol": "♓︎",
+      "color": "#4A90E2",
+      "keywords": ["faith", "trust", "hope", "miracles"],
+      "meaning": {
+        "es": "La fe mueve montañas. Júpiter en Piscis amplifica tu capacidad de creer en lo imposible. Los milagros existen para quienes creen.",
+        "en": "Faith moves mountains. Jupiter in Pisces amplifies your capacity to believe in the impossible. Miracles exist for those who believe."
+      },
+      "dailyAction": {
+        "es": "Elige creer en algo que parece imposible. La fe es el primer paso.",
+        "en": "Choose to believe in something that seems impossible. Faith is the first step."
+      },
+      "affirmation": {
+        "es": "Creo en los milagros y los atraigo a mi vida",
+        "en": "I believe in miracles and attract them to my life"
+      }
+    },
+    {
+      "id": "pisces-venus-flow",
+      "sign": "Pisces",
+      "element": "Water",
+      "modality": "Mutable",
+      "planet": "Venus",
+      "action": "Flow",
+      "symbol": "♓︎",
+      "color": "#4A90E2",
+      "keywords": ["surrender", "grace", "ease", "acceptance"],
+      "meaning": {
+        "es": "El agua encuentra siempre su camino. Venus en Piscis te enseña el poder de fluir con la vida. Suelta el control y confía.",
+        "en": "Water always finds its way. Venus in Pisces teaches you the power of flowing with life. Release control and trust."
+      },
+      "dailyAction": {
+        "es": "Suelta el control en una situación. Permite que las cosas fluyan naturalmente.",
+        "en": "Release control in a situation. Allow things to flow naturally."
+      },
+      "affirmation": {
+        "es": "Fluyo con gracia hacia mi mayor bien",
+        "en": "I flow with grace toward my highest good"
+      }
+    },
+    {
+      "id": "void-luna-rest",
+      "sign": "Void",
+      "element": "Spirit",
+      "modality": "Special",
+      "planet": "Luna",
+      "action": "Rest",
+      "symbol": "☽",
+      "color": "#1A1A2E",
+      "keywords": ["pause", "reflection", "stillness", "renewal"],
+      "meaning": {
+        "es": "En el vacío existe la posibilidad infinita. Esta carta especial te invita a pausar, descansar y permitir que la renovación suceda naturalmente.",
+        "en": "In the void exists infinite possibility. This special card invites you to pause, rest, and allow renewal to happen naturally."
+      },
+      "dailyAction": {
+        "es": "Toma un día de descanso genuino. No hagas, simplemente sé.",
+        "en": "Take a day of genuine rest. Don't do, simply be."
+      },
+      "affirmation": {
+        "es": "En el descanso encuentro mi renovación",
+        "en": "In rest I find my renewal"
+      }
+    },
+    {
+      "id": "eclipse-rahu-leap",
+      "sign": "Eclipse",
+      "element": "Spirit",
+      "modality": "Special",
+      "planet": "Rahu",
+      "action": "Leap",
+      "symbol": "☊",
+      "color": "#4A0E4E",
+      "keywords": ["destiny", "courage", "transformation", "fate"],
+      "meaning": {
+        "es": "Los eclipses marcan puntos de inflexión. Esta carta especial señala un momento de salto cuántico. El destino te llama a dar un paso decisivo.",
+        "en": "Eclipses mark turning points. This special card signals a moment of quantum leap. Destiny calls you to take a decisive step."
+      },
+      "dailyAction": {
+        "es": "Identifica el salto que has estado evitando. Hoy es el día de atreverte.",
+        "en": "Identify the leap you've been avoiding. Today is the day to dare."
+      },
+      "affirmation": {
+        "es": "Doy el salto hacia mi destino más elevado",
+        "en": "I leap toward my highest destiny"
+      }
+    },
+    {
+      "id": "solstice-sun-culminate",
+      "sign": "Solstice",
+      "element": "Spirit",
+      "modality": "Special",
+      "planet": "Sun",
+      "action": "Culminate",
+      "symbol": "☀",
+      "color": "#FFD700",
+      "keywords": ["completion", "peak", "achievement", "celebration"],
+      "meaning": {
+        "es": "El solsticio marca el punto más alto del sol. Esta carta especial celebra la culminación de un ciclo. Has llegado a una cima importante.",
+        "en": "The solstice marks the sun's highest point. This special card celebrates the culmination of a cycle. You've reached an important peak."
+      },
+      "dailyAction": {
+        "es": "Reconoce y celebra algo que has logrado completar. Honra tu camino.",
+        "en": "Recognize and celebrate something you've completed. Honor your journey."
+      },
+      "affirmation": {
+        "es": "Celebro la culminación de mis esfuerzos",
+        "en": "I celebrate the culmination of my efforts"
+      }
+    },
+    {
+      "id": "equinox-earth-balance",
+      "sign": "Equinox",
+      "element": "Spirit",
+      "modality": "Special",
+      "planet": "Earth",
+      "action": "Balance",
+      "symbol": "⊕",
+      "color": "#228B22",
+      "keywords": ["equilibrium", "harmony", "equality", "center"],
+      "meaning": {
+        "es": "El equinoccio trae igual luz y oscuridad. Esta carta especial te invita a encontrar el equilibrio perfecto entre opuestos. Centra tu energía.",
+        "en": "The equinox brings equal light and darkness. This special card invites you to find the perfect balance between opposites. Center your energy."
+      },
+      "dailyAction": {
+        "es": "Identifica un área de tu vida que necesita equilibrio y toma acción para centrarla.",
+        "en": "Identify an area of your life that needs balance and take action to center it."
+      },
+      "affirmation": {
+        "es": "Encuentro el equilibrio perfecto en mi vida",
+        "en": "I find perfect balance in my life"
+      }
+    }
+  ],
+  "metadata": {
+    "version": "1.0",
+    "totalCards": 40,
+    "elements": {
+      "Fire": {"color": "#FF6B35", "signs": ["Aries", "Leo", "Sagittarius"]},
+      "Earth": {"color": "#8B4513", "signs": ["Taurus", "Virgo", "Capricorn"]},
+      "Air": {"color": "#C0C0C0", "signs": ["Gemini", "Libra", "Aquarius"]},
+      "Water": {"color": "#4A90E2", "signs": ["Cancer", "Scorpio", "Pisces"]},
+      "Spirit": {"color": "#9B59B6", "signs": ["Void", "Eclipse", "Solstice", "Equinox"]}
+    },
+    "modalities": {
+      "Cardinal": ["Aries", "Cancer", "Libra", "Capricorn"],
+      "Fixed": ["Taurus", "Leo", "Scorpio", "Aquarius"],
+      "Mutable": ["Gemini", "Virgo", "Sagittarius", "Pisces"],
+      "Special": ["Void", "Eclipse", "Solstice", "Equinox"]
+    }
+  }
+}
